@@ -6,9 +6,10 @@ import './About.css';
 const tags = [
   'Computer Science',
   'Media',
+  'Art & Design',
   'Creative Technology',
   '3D Printing',
-  'Currently: SWE Intern @ State Farm',
+  "Summer '27: Thrive Intern @ Duolingo",
 ];
 
 const reveal = {
@@ -41,11 +42,12 @@ export default function About() {
         </motion.div>
 
         <motion.p className="about-body" variants={reveal}>
-          I'm a Computer Science student at the University of Illinois
-          Urbana-Champaign, minoring in Media, and currently working as a
-          Software Engineering Intern at State Farm. Lately I've been drawn to
-          the space where creative technology lives &mdash; anywhere code and
-          art overlap.
+          I'm a sophomore studying Computer Science at the University of
+          Illinois Urbana-Champaign, minoring in Media and Art &amp; Design. I
+          spent summer 2026 as a Software Engineering Intern at State Farm,
+          and I'll be a Thrive intern at Duolingo in summer 2027.
+          Lately I've been drawn to the space where creative technology lives
+          &mdash; anywhere code and art overlap.
         </motion.p>
 
         <motion.p className="about-body" variants={reveal}>

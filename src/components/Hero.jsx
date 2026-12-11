@@ -39,7 +39,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1, type: 'spring', stiffness: 260, damping: 18 }}
         >
-          rising sophomore &middot; UIUC
+          sophomore &middot; UIUC
         </motion.p>
 
         <motion.h1

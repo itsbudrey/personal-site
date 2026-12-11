@@ -26,7 +26,7 @@ const projects = [
     name: 'B[U]ILT 2 Launch',
     description:
       'A game my team of five made for NASA Space Apps 2026. I planned the build and divided up the work.',
-    tag: '[Add your stack]',
+    tag: 'HTML, CSS, JavaScript, Azure Static Web Apps',
     href: 'https://gray-cliff-0754f071e.4.azurestaticapps.net/',
     linkLabel: 'play it',
     status: 'won the art & technology track',
@@ -38,7 +38,7 @@ const projects = [
     name: 'Cookie @ University',
     description:
       'A game where you walk Cookie, a gingerbread doll, around UIUC and pick places that fit her mood.',
-    tag: '[Add your stack]',
+    tag: 'HTML, CSS, JavaScript, PWA',
     // href: '[Add link]',
     status: 'work in progress, hand-drawn art coming soon',
     bloomed: true,

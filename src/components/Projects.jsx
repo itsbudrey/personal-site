@@ -27,7 +27,8 @@ const projects = [
     description:
       'A game my team of five made for NASA Space Apps 2026. I planned the build and divided up the work.',
     tag: '[Add your stack]',
-    // href: '[Add link]',
+    href: 'https://gray-cliff-0754f071e.4.azurestaticapps.net/',
+    linkLabel: 'play it',
     status: 'won the art & technology track',
     bloomed: true,
     left: 50,

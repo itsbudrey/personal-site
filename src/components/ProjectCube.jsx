@@ -17,7 +17,7 @@ export default function ProjectCube({ project, onClose }) {
     {
       key: 'link',
       title: 'link',
-      body: project.href ? 'view on GitHub' : 'not public yet',
+      body: project.href ? project.linkLabel ?? 'view on GitHub' : 'not public yet',
       href: project.href,
     },
   ];
